@@ -1,0 +1,6 @@
+{
+  "name": "OBVERSE",
+  "description": "OBVERSE — Interactive techwear lookbook slider with shoppable hotspots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
